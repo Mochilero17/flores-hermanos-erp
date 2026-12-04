@@ -1,0 +1,4 @@
+<odoo noupdate="1">
+ <record id="route_demo" model="flores.route"><field name="name">Lima - Arequipa (DEMO)</field><field name="origin">Lima</field><field name="destination">Arequipa</field></record>
+ <record id="partner_demo" model="res.partner"><field name="name">Pasajero ficticio DEMO</field></record>
+</odoo>

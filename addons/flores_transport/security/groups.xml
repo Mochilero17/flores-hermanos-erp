@@ -1,0 +1,5 @@
+<odoo>
+ <record id="group_operator" model="res.groups"><field name="name">Flores / Operador</field><field name="implied_ids" eval="[(4, ref('base.group_user'))]"/></record>
+ <record id="group_manager" model="res.groups"><field name="name">Flores / Responsable</field><field name="implied_ids" eval="[(4, ref('group_operator'))]"/></record>
+ <record id="group_gerencia" model="res.groups"><field name="name">Flores / Gerencia (consulta)</field><field name="implied_ids" eval="[(4, ref('base.group_user'))]"/></record>
+</odoo>

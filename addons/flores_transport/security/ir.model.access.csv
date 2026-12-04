@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+route_op,route operator,model_flores_route,group_operator,1,0,0,0
+trip_op,trip operator,model_flores_trip,group_operator,1,0,0,0
+booking_op,booking operator,model_flores_booking,group_operator,1,1,1,0
+route_mgr,route manager,model_flores_route,group_manager,1,1,1,1
+trip_mgr,trip manager,model_flores_trip,group_manager,1,1,1,1
+booking_mgr,booking manager,model_flores_booking,group_manager,1,1,1,1
+route_ger,route gerencia,model_flores_route,group_gerencia,1,0,0,0
+trip_ger,trip gerencia,model_flores_trip,group_gerencia,1,0,0,0
+booking_ger,booking gerencia,model_flores_booking,group_gerencia,1,0,0,0

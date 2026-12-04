@@ -1,0 +1,4 @@
+OK: 8 Python, 3 XML, manifest y 9 ACL; sin ejecución Odoo.
+
+Estado: validación estática realizada en el entorno de generación. Docker no disponible; instalación, ejecución, pruebas Odoo y verificación de interfaces pendientes.
+OK: YAML parseable, puerto web loopback, DB sin publicación, secretos reales ausentes, dependencia purchase_stock presente.
